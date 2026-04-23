@@ -1,0 +1,50 @@
+
+/* styles.css */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+#appView {
+  min-height: 100vh;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 12px;
+}
+
+.sidebar {
+  background: #1f2937;
+  color: white;
+  min-height: calc(100vh - 56px);
+}
+
+.sidebar button {
+  color: #d1d5db;
+}
+
+.sidebar button:hover {
+  background: #374151;
+  color: white;
+}
+
+.content {
+  background: #f9fafb;
+  min-height: calc(100vh - 56px);
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.error {
+  color: red;
+  font-size: 0.85em;
+}
+
